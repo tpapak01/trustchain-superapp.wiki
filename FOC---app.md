@@ -33,8 +33,28 @@ be placed in the main storage directory of the phone.
 The user can press the “Execute code from jar” button to execute the file specified in the apk
 inputBox, which should also be stored in the main storage directory of the phone.
 
+# 2 Guide
 
-# 2 Extra info
+## Upload
+
+Enter file location in the upper text box and press "upload torrent".
+Press "inform peers".
+
+Download/Execute
+
+
+1. Retrieve Torrents
+
+click Retrieve list of torrents.
+![](https://ibb.co/zVHSvRV)
+
+
+2. Download
+
+3. Execute apk
+
+
+# 3 Extra info
 
 * At any point, a download can be stopped by pressing at the stop button. Additionally, initializing
 a different download will cause the last download to stop, but the progress remains until the
