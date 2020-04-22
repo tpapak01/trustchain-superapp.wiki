@@ -46,9 +46,8 @@ Download/Execute
 1. Retrieve Torrents
 
 click Retrieve list of torrents.
-![](https://ibb.co/zVHSvRV)
 
-<img src="https://ibb.co/zVHSvRV" width="180">
+<img src="https://i.imgur.com/JVNw9U5.jpg" width="180">
 
 2. Download
 
