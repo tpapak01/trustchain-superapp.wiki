@@ -48,6 +48,7 @@ Download/Execute
 click Retrieve list of torrents.
 ![](https://ibb.co/zVHSvRV)
 
+<img src="https://ibb.co/zVHSvRV" width="180">
 
 2. Download
 
