@@ -40,7 +40,7 @@ inputBox, which should also be stored in the main storage directory of the phone
 Enter file location in the upper text box and press "upload torrent".
 Press "inform peers".
 
-Download/Execute
+## Download/Execute
 
 
 1. Retrieve Torrents
