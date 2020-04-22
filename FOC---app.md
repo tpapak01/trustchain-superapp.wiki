@@ -3,7 +3,9 @@ Describing the main use case of our app
 
 We present the main use case of our app, step by step, through which our contributions to the whole
 “superapp” project become visible.
+
 • Creating a torrent out of any file
+
 The user has a file he wants to distribute to the rest of the peers in the superapp’s network, say
 “image.png”. Suppose this file resides in the main directory of his Android phone’s storage (the
 root directory of Internal Storage). The user writes the name of the file in the torrent inputBox,
