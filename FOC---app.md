@@ -75,7 +75,7 @@ Here are the constraints a developer needs to strictly follow to develop an app 
 
 Other then these constraints, a developer can follow the normal android development procedures for further functionalities.
 
-_**NOTE:** Our platform follows the normal android activity behavior, for example when the screen orientation changes the activity is destroyed and created again and thus the MainFragment is destroyed as well. Therefore, it is the developer's responsibility to implement state persistence as it suits the developer Further information on saving UI states can be found on: https://developer.android.com/topic/libraries/architecture/saving-states._ 
+_**NOTE:** Our platform follows the normal android activity behavior, for example when the screen orientation changes the activity is destroyed and created again and thus the MainFragment is destroyed and recreated as well but not reloaded from the APK. Therefore, it is the developer's responsibility to implement state persistence as it suits the developer Further information on saving UI states can be found on: https://developer.android.com/topic/libraries/architecture/saving-states._ 
 
 ### A "Hello World!" example
 ```java
