@@ -74,7 +74,6 @@ Here are the constraints a developer needs to strictly follow to develop an app 
 * As our platform internally uses DexClassLoader in order to load classes from an APK, it is really difficult to load precompiled layout resources from the APK. Therefore the developer needs to programatically build the layout instead of using XML files or pre compiled resources to build a UI.
 
 ### A "Hello World!" example
-
 `package com.execmodule.helloworld;
 
 import android.annotation.SuppressLint;
@@ -119,6 +118,7 @@ public class MainFragment extends Fragment {
     }
 }`
 
+
 ### Extra functionalities
 
 
@@ -130,4 +130,4 @@ next time.
 
 * The torrent inputBox must include either a magnet link or a torrent file (extension .torrent
 included), except for the case of uploading, where the actual extension of the file is required
-(e.g. image.png). If an inputBox is left empty, the default value is assumed by the app.
+(e.g. image.png). If an inputBox is left empty, the default value is assumed by the app
