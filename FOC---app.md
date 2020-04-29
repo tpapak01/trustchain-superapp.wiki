@@ -74,7 +74,8 @@ Here are the constraints a developer needs to strictly follow to develop an app 
 * As our platform internally uses DexClassLoader in order to load classes from an APK, it is really difficult to load precompiled layout resources from the APK. Therefore the developer needs to programatically build the layout instead of using XML files or pre compiled resources to build a UI.
 
 ### A "Hello World!" example
-`    package com.execmodule.helloworld;
+```java
+    package com.execmodule.helloworld;
 
     import android.annotation.SuppressLint;
     import android.os.Bundle;
@@ -117,7 +118,7 @@ Here are the constraints a developer needs to strictly follow to develop an app 
             return view;
         }
     }
-`
+```
 
 
 ### Extra functionalities
