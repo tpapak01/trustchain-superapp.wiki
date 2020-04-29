@@ -58,7 +58,7 @@ This should auto fill in the first text box. Then proceed with the download by p
 
 This should result in the information to be displayed such that you are able to enter the apk name into the lower text box and hit execute.
 
-once the button has been pressed the application should launch.
+Once the button has been pressed the application should launch.
 
 <img src="https://i.imgur.com/0rAe9Q3.jpg" width="180">
 
