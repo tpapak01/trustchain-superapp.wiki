@@ -62,7 +62,11 @@ once the button has been pressed the application should launch.
 
 <img src="https://i.imgur.com/0rAe9Q3.jpg" width="180">
 
-# 3 Extra info
+# 3 How to develop a module for execution in our app
+
+
+
+# 4 Extra info
 
 * At any point, a download can be stopped by pressing at the stop button. Additionally, initializing
 a different download will cause the last download to stop, but the progress remains until the
