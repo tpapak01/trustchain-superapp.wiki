@@ -73,6 +73,10 @@ Here are the constraints a developer needs to strictly follow to develop an app 
 
 * As our platform internally uses DexClassLoader in order to load classes from an APK, it is really difficult to load precompiled layout resources from the APK. Therefore the developer needs to programatically build the layout instead of using XML files or pre compiled resources to build a UI.
 
+Other then these constraints, a developer can follow the normal android development procedures for further functionalities.
+
+_**NOTE:** Our platform follows the normal android activity behavior, for example when the screen orientation changes the activity is destroyed and created again and thus the MainFragment is destroyed as well. Therefore, it is the developer's responsibility to implement state persistence as it suits the developer Further information on saving UI states can be found on: https://developer.android.com/topic/libraries/architecture/saving-states._ 
+
 ### A "Hello World!" example
 ```java
 package com.execmodule.helloworld;
@@ -119,9 +123,6 @@ public class MainFragment extends Fragment {
     }
 }
 ```
-
-
-### Extra functionalities
 
 
 # 4 Extra info
