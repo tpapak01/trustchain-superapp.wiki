@@ -108,11 +108,11 @@ public class MainFragment extends Fragment {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 
         Button mybutton = new Button(container.getContext());
-        mybutton.setText("hai");
-        mybutton.setId(3);
+        mybutton.setText("hello world");
+        mybutton.setId(2);
         mybutton.setOnClickListener(buttOnClickListener);
         mybutton.setLayoutParams(lp);
-        mylayout.addView(mybutton, 1);
+        mylayout.addView(mybutton);
 
         View view = mylayout;
         return view;
