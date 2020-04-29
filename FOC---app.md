@@ -64,6 +64,9 @@ once the button has been pressed the application should launch.
 
 # 3 How to develop a module for execution in our app
 
+## Code and layout constraints
+## A "Hello World!" example
+## Extra functionalities
 
 
 # 4 Extra info
