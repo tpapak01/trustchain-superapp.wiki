@@ -74,50 +74,49 @@ Here are the constraints a developer needs to strictly follow to develop an app 
 * As our platform internally uses DexClassLoader in order to load classes from an APK, it is really difficult to load precompiled layout resources from the APK. Therefore the developer needs to programatically build the layout instead of using XML files or pre compiled resources to build a UI.
 
 ### A "Hello World!" example
-`
-{package com.execmodule.helloworld;
+`    package com.execmodule.helloworld;
 
-import android.annotation.SuppressLint;
-import android.os.Bundle;
+    import android.annotation.SuppressLint;
+    import android.os.Bundle;
 
-import androidx.fragment.app.Fragment;
+    import androidx.fragment.app.Fragment;
 
-import android.util.Log;
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.Button;
-import android.widget.EditText;
-import android.widget.LinearLayout;
+    import android.util.Log;
+    import android.view.LayoutInflater;
+    import android.view.View;
+    import android.view.ViewGroup;
+    import android.widget.Button;
+    import android.widget.EditText;
+    import android.widget.LinearLayout;
 
-public class MainFragment extends Fragment {
+    public class MainFragment extends Fragment {
 
-    public MainFragment() {
-        // Required empty public constructor
+        public MainFragment() {
+            // Required empty public constructor
+        }
+        public static MainFragment newInstance(String param1, String param2) {
+            MainFragment fragment = new MainFragment();
+            return fragment;
+        }
+
+        @Override
+        public View onCreateView(LayoutInflater inflater, ViewGroup container,
+                                 Bundle savedInstanceState) {
+
+            LinearLayout mylayout = new LinearLayout(container.getContext());
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
+
+            Button mybutton = new Button(container.getContext());
+            mybutton.setText("hai");
+            mybutton.setId(3);
+            mybutton.setOnClickListener(buttOnClickListener);
+            mybutton.setLayoutParams(lp);
+            mylayout.addView(mybutton, 1);
+
+            View view = mylayout;
+            return view;
+        }
     }
-    public static MainFragment newInstance(String param1, String param2) {
-        MainFragment fragment = new MainFragment();
-        return fragment;
-    }
-
-    @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-
-        LinearLayout mylayout = new LinearLayout(container.getContext());
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
-
-        Button mybutton = new Button(container.getContext());
-        mybutton.setText("hai");
-        mybutton.setId(3);
-        mybutton.setOnClickListener(buttOnClickListener);
-        mybutton.setLayoutParams(lp);
-        mylayout.addView(mybutton, 1);
-
-        View view = mylayout;
-        return view;
-    }
-}}
 `
 
 
